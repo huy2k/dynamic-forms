@@ -21,7 +21,6 @@ import { DynamicFormComponentMap } from '../../tokens/dynamic-form.tokens';
   styles: [`
     .dynamic-form {
       padding: 1rem;
-      border: 1px solid #ccc;
       border-radius: 8px;
     }
     button {
