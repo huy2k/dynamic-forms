@@ -1,0 +1,21 @@
+<div style="padding: 2rem; max-width: 500px; font-family: sans-serif;">
+      <h2>Test Dynamic Form (Signal v20)</h2>
+      
+      <div style="margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+        <button (click)="currentTheme.set(basicTheme)">Dùng Basic Theme</button>
+        <button (click)="currentTheme.set(materialTheme)">Dùng Material Theme</button>
+        <button (click)="loadRolesFromApi()" style="background: #4caf50; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;">
+          Load Select Options from API
+        </button>
+      </div>
+
+      <hr style="margin-bottom: 20px;">
+
+      <!-- Component thư viện sẽ tự động sinh HTML dựa trên JSON Array bên dưới -->
+      <lib-dynamic-form 
+        [config]="formConfig()" 
+        [theme]="currentTheme()"
+        (submitForm)="onFormSubmit($event)">
+      </lib-dynamic-form>
+      
+    </div>

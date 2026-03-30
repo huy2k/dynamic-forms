@@ -1,0 +1,17 @@
+/* You can add global styles to this file, and also import other style files */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+.custom-container-style {
+  border: 1px solid #007bff !important;
+  padding: 10px;
+  background-color: #f0f8ff;
+  border-radius: 8px !important;
+}
+
+.custom-input-style {
+  background-color: #ddcbcb;
+  border: 2px solid #c02161 !important;
+  color: #1d0710;
+  font-weight: bold;
+  border-radius: 8px !important;
+}

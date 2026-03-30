@@ -1,0 +1,14 @@
+{
+  "name": "@dynamic-forms/ui-basic",
+  "version": "1.0.0",
+  "peerDependencies": {
+    "@angular/common": "^20.3.18",
+    "@angular/core": "^20.3.18",
+    "@angular/forms": "^20.3.18",
+    "@dynamic-forms/core": "^1.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
